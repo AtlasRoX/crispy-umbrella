@@ -1,0 +1,453 @@
+[00:00:01.602] Server  LOG     
+[00:00:01.603] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.603] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.604] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:01.605] Server  LOG     
+[00:00:01.605] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:01.605] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:01.605] Server  LOG     
+[00:00:01.848] Server  LOG      ✓ Ready in 1186ms
+[00:02:06.113] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:06.252] Browser ERROR   In HTML, %s cannot be a descendant of <%s>.
+This will cause a hydration error.%s <button> button 
+
+  ...
+    <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+            <SegmentViewNode type="page" pagePath="page.tsx">
+              <SegmentTrieNode>
+              <Home>
+                <main className="min-h-scre...">
+                  <div>
+                  <div className="relative z-10">
+                    <header>
+                    <div className="container ...">
+                      <ProgressOverview>
+                      <DaysList>
+                        <div className="space-y-4">
+                          <h2>
+                          <DayAccordion day={{dayNumber:1, ...}} onUpdate={function handleDayUpdate}>
+                            <div className="group bg-c...">
+>                             <button
+>                               onClick={function onClick}
+>                               className="w-full px-8 py-6 flex items-center justify-between hover:bg-gradient-to-r h..."
+>                             >
+                                <div className="flex items...">
+>                                 <button
+>                                   onClick={function onClick}
+>                                   className="flex-shrink-0 transition-transform hover:scale-110"
+>                                 >
+                                  ...
+                                ...
+                          ...
+            ...
+          ...
+
+[00:02:06.252] Browser ERROR   <%s> cannot contain a nested %s.
+See this log for the ancestor stack trace. button <button>
+[00:02:06.453] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:06.453] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:06.453] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765549607009}
+[00:03:14.471] Server  LOG      ✓ Compiled in 746ms
+[00:07:27.616] Server  LOG      ✓ Compiled in 794ms
+[00:08:02.594] Server  LOG      ✓ Compiled in 368ms
+[00:08:15.657] Server  LOG      ✓ Compiled in 227ms
+[00:08:17.484] Server  LOG      ✓ Compiled in 96ms
+[00:08:42.073] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:42.377] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:08:42.377] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:08:42.377] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765550002954}
+[00:08:53.913] Server  LOG      ✓ Compiled in 274ms
+[00:09:02.408] Server  LOG      ✓ Compiled in 131ms
+[00:09:04.460] Server  LOG      ✓ Compiled in 97ms
+[00:10:18.459] Server  LOG      ✓ Compiled in 1330ms
+[00:11:12.181] Server  LOG      ✓ Compiled in 155ms
+[00:12:13.815] Server  LOG      ✓ Compiled in 792ms
+[00:12:28.828] Server  LOG      ✓ Compiled in 213ms
+[00:14:39.230] Server  LOG      ✓ Compiled in 136ms
+[00:37:39.728] Server  LOG      ✓ Compiled in 483ms
+[00:38:14.343] Server  LOG      ✓ Compiled in 486ms
+[00:39:45.805] Server  LOG      ✓ Compiled in 672ms
+[00:41:05.785] Server  LOG      ✓ Compiled in 3.6s
+[00:44:07.501] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:44:07.735] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:44:07.735] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:44:07.735] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765552128318}
+[00:45:03.750] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:45:03.942] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:45:03.942] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:45:03.942] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765552184525}
+[00:46:27.266] Server  LOG      ✓ Compiled in 1359ms
+[00:46:28.279] Browser ERROR   ./lib/sample-data.ts:130:115
+Parsing ecmascript source code failed
+  128 |       { question: "Which tag is used to define the most important heading?", answer: "<h1>" },
+  129 |       { question: "What are the three main parts of the CSS Box Model (inside to outside)?", answer: "Content → Padding → Border → Margin" },
+> 130 |       { question: "How do you make a comment in HTML vs CSS?", answer: "HTML: <!-- comment -->, CSS: /* comment */" },
+      |                                                                                                                   ^^^^
+  131 |     ],
+  132 | javascriptConcept: {
+  133 |   name: "Variables (let vs const)",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./lib/sample-data.ts [Client Component Browser]
+    ./lib/storage.ts [Client Component Browser]
+    ./components/progress-overview.tsx [Client Component Browser]
+    ./components/progress-overview.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/sample-data.ts [Client Component SSR]
+    ./lib/storage.ts [Client Component SSR]
+    ./components/progress-overview.tsx [Client Component SSR]
+    ./components/progress-overview.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+[00:46:39.072] Server  LOG      ✓ Compiled in 153ms
+[00:50:32.602] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:32.856] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:50:32.856] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:50:32.857] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765552513428}
+[00:51:38.191] Server  LOG      ✓ Compiled in 1220ms
+[00:51:55.600] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:51:55.922] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:51:55.923] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:51:55.923] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765552596464}
+[00:53:33.375] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:33.652] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:53:33.653] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:53:33.653] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765552694239}
+[01:00:28.349] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:00:28.567] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:00:28.567] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:00:28.567] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765553109156}
+[01:17:05.983] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:17:06.215] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:17:06.215] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:17:06.215] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765554106789}
+[01:18:19.375] Server  LOG      ✓ Compiled in 1149ms
+[01:18:48.447] Server  LOG      ✓ Compiled in 87ms
+[01:20:27.059] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:20:27.350] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:20:27.350] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:20:27.350] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765554307934}
+[01:29:59.879] Server  LOG      ✓ Compiled in 1406ms
+[01:30:12.995] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:30:13.417] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:30:13.418] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:30:13.418] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765554894004}
+[01:31:40.074] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:31:40.301] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:31:40.301] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:31:40.301] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765554980890}
+[01:33:20.720] Server  LOG      ✓ Compiled in 2.1s
+[01:33:36.826] Server  LOG      ✓ Compiled in 424ms
+[01:39:15.005] Server  LOG      ✓ Compiled in 1141ms
+[01:41:18.470] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:18.734] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:41:18.734] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:41:18.734] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765555559315}
+[01:44:06.836] Server  LOG      ✓ Compiled in 2.2s
+[01:44:49.366] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:44:49.742] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:44:49.743] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:44:49.743] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765555770321}
+[01:47:09.268] Server  LOG      ✓ Compiled in 656ms
+[01:49:02.237] Server  LOG      ✓ Compiled in 354ms
+[01:51:24.255] Server  LOG      ✓ Compiled in 710ms
+[01:54:32.355] Server  LOG      ✓ Compiled in 192ms
+[01:54:59.720] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:55:00.068] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:55:00.068] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:55:00.068] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765556380636}
+[01:56:56.125] Server  LOG      ✓ Compiled in 1224ms
+[01:59:21.062] Server  LOG      ✓ Compiled in 233ms
+[02:01:28.269] Server  LOG      ✓ Compiled in 975ms
+[02:03:54.234] Server  LOG      ✓ Compiled in 887ms
+[02:06:34.464] Server  LOG      ✓ Compiled in 886ms
+[02:08:45.360] Server  LOG      ✓ Compiled in 458ms
+[02:13:52.512] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:13:52.944] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:13:52.944] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:13:52.944] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765557513523}
+[02:18:01.765] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:18:02.166] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:18:02.166] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:18:02.166] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765557762739}
+[02:24:49.231] Server  LOG      ✓ Compiled in 1632ms
+[02:24:57.280] Server  LOG      ✓ Compiled in 142ms
+[02:25:07.573] Server  LOG      ✓ Compiled in 148ms
+[02:25:10.625] Server  LOG      ✓ Compiled in 851ms
+[02:25:53.214] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:25:53.812] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:25:53.812] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:25:53.813] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765558234391}
+[02:31:23.613] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:31:24.031] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:31:24.032] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:31:24.032] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765558564611}
+[02:31:33.988] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:31:34.199] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:31:34.199] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:31:34.199] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765558574777}
+[02:31:35.923] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:31:36.121] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:31:36.121] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:31:36.121] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765558576710}
+[02:32:46.447] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:32:46.743] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:32:46.743] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:32:46.743] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765558647329}
+[02:32:53.645] Server  ERROR   C:\Users\ghotc\Downloads\resume-website-build\.next\dev\server\chunks\ssr\[root-of-the-server]__53c2b997._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[02:32:53.662] Server  ERROR    ⨯ ReferenceError: Sparkles is not defined
+[02:32:53.853] Browser ERROR   uncaughtError: ReferenceError: Sparkles is not defined
+[02:32:59.239] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:33:00.087] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:33:00.087] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:33:00.088] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765558660620}
+[02:33:03.444] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:33:03.798] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:33:03.798] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:33:03.798] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765558664362}
+[02:35:42.002] Server  LOG      ✓ Compiled in 1814ms
+[02:35:58.269] Server  LOG      ✓ Compiled in 437ms
+[02:36:25.689] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:36:26.042] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:36:26.043] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:36:26.043] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765558866619}
+[02:38:28.563] Server  LOG      ✓ Compiled in 1701ms
+[02:39:20.222] Server  LOG      ✓ Compiled in 214ms
+[02:40:47.017] Server  LOG      ✓ Compiled in 270ms
+[02:40:51.131] Server  LOG      ✓ Compiled in 154ms
+[02:40:54.817] Server  LOG      ✓ Compiled in 108ms
+[02:40:57.210] Server  LOG      ✓ Compiled in 467ms
+[02:42:22.040] Server  LOG      ✓ Compiled in 2.1s
+[02:42:22.567] Server  LOG      ✓ Compiled in 437ms
+[02:42:24.896] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:24.896] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:24.897] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:24.897] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:25.047] Server  LOG      ✓ Compiled in 236ms
+[02:42:25.896] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:25.896] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:35.989] Server  LOG      ✓ Compiled in 258ms
+[02:42:36.698] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:36.699] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:49.757] Server  LOG      ✓ Compiled in 552ms
+[02:42:49.931] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:42:49.931] Browser ERROR   ./components/days-list.tsx:6:1
+Export DayModal doesn't exist in target module
+  4 | import { DayAccordion } from "@/components/day-accordion"
+  5 | import { DayCard } from "@/components/day-card"
+> 6 | import { DayModal } from "@/components/day-modal"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ViewToggle } from "@/components/view-toggle"
+  8 | import { getDaysData } from "@/lib/storage"
+  9 | import type { DayData } from "@/lib/types"
+
+The export DayModal was not found in module [project]/components/day-modal.tsx [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./components/days-list.tsx
+    ./app/page.tsx
+[02:43:51.460] Server  LOG      ✓ Compiled in 1704ms
+[02:45:59.033] Server  LOG      ✓ Compiled in 2.1s
+[02:47:11.442] Server  LOG      ✓ Compiled in 1538ms
+[02:47:12.352] Server  LOG      ✓ Compiled in 124ms
+[02:49:00.162] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:49:00.492] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:49:00.492] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:49:00.492] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765559621071}
+[02:56:50.381] Server  LOG      ✓ Compiled in 1374ms
+[02:57:01.838] Server  LOG      ✓ Compiled in 187ms
+[02:57:22.934] Browser LOG     Toggling completion for Day 2 from false to true
+[02:57:22.934] Browser LOG     handleDayUpdate called for Day 2 completed: true
+[02:57:22.934] Browser LOG     Updated days array and localStorage
+[02:58:20.396] Browser LOG     Toggling completion for Day 1 from false to true
+[02:58:20.397] Browser LOG     handleDayUpdate called for Day 1 completed: true
+[02:58:20.397] Browser LOG     Updated days array and localStorage
+[02:58:23.013] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:58:23.931] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:58:23.931] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:58:23.931] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765560184506}
+[02:58:29.045] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:58:29.682] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:58:29.682] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:58:29.682] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765560190260}
+[02:58:34.529] Browser LOG     Toggling completion for Day 3 from false to true
+[02:58:34.529] Browser LOG     handleDayUpdate called for Day 3 completed: true
+[02:58:34.529] Browser LOG     Updated days array and localStorage
+[02:58:37.661] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:58:38.150] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:58:38.150] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:58:38.150] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765560198730}
+[02:58:40.165] Browser LOG     Toggling completion for Day 3 from true to false
+[02:58:40.165] Browser LOG     handleDayUpdate called for Day 3 completed: false
+[02:58:40.165] Browser LOG     Updated days array and localStorage
+[02:58:41.257] Browser LOG     Toggling completion for Day 2 from true to false
+[02:58:41.257] Browser LOG     handleDayUpdate called for Day 2 completed: false
+[02:58:41.257] Browser LOG     Updated days array and localStorage
+[02:58:42.474] Browser LOG     Toggling completion for Day 1 from true to false
+[02:58:42.474] Browser LOG     handleDayUpdate called for Day 1 completed: false
+[02:58:42.474] Browser LOG     Updated days array and localStorage
